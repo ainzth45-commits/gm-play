@@ -1,0 +1,1 @@
+import{F as e}from"./index-BoFMGG_M.js";var t=({class:t})=>e(`div`,{class:`sweat ${t}`,"aria-hidden":`true`,children:[e(`i`,{}),e(`i`,{}),e(`i`,{})]});export{t};
