@@ -1,1 +1,0 @@
-import{F as e,U as t,V as n}from"./index-BHJG-wO0.js";var r=1500;function i(){let[e,i]=n(null);return t(()=>{if(!e)return;let t=setTimeout(()=>i(null),r);return()=>clearTimeout(t)},[e]),[e,(e,t=`good`)=>i(n=>({text:e,tone:t,no:(n?.no??0)+1}))]}var a=({shout:t})=>t&&e(`p`,{class:`shout`,"data-tone":t.tone,"data-testid":`shout`,children:t.text},t.no);export{i as n,a as t};

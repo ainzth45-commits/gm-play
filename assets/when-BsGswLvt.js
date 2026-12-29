@@ -1,0 +1,1 @@
+function e({timeStamp:e},t=performance.now()){return e<=t&&e>t-400?e:t}export{e as t};

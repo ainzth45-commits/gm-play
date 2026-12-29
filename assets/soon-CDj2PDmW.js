@@ -1,0 +1,1 @@
+function e(e){document.readyState===`complete`?setTimeout(e,1200):window.addEventListener(`load`,e,{once:!0})}export{e as t};
