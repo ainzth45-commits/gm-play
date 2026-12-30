@@ -1,0 +1,1 @@
+var e=({bots:e})=>e?`ตัว`:`คน`;export{e as t};
