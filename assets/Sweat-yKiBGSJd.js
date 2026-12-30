@@ -1,0 +1,1 @@
+import{P as e}from"./index-C1hc1R4n.js";var t=({class:t})=>e(`div`,{class:`sweat ${t}`,"aria-hidden":`true`,children:[e(`i`,{}),e(`i`,{}),e(`i`,{})]});export{t};

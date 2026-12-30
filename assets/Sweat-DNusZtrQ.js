@@ -1,1 +1,0 @@
-import{P as e}from"./index-DBV2-xkG.js";var t=({class:t})=>e(`div`,{class:`sweat ${t}`,"aria-hidden":`true`,children:[e(`i`,{}),e(`i`,{}),e(`i`,{})]});export{t};
